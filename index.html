@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Bring More Color and Creativity into Your Home</title>
+  <meta name="description" content="Simple decorating ideas for a bright, cheerful, and personalized living space, from colorful accessories to handmade ornaments and seasonal displays.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Bring More Color and Creativity into Your Home">
+  <meta property="og:description" content="Simple decorating ideas for a bright, cheerful, and personalized living space.">
+  <meta property="og:image" content="blog.png">
+  <meta name="theme-color" content="#FAFAFD">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #FAFAFD;
+      --ink: #241F3D;
+      --ink-soft: #55506E;
+      --line: #E4E2EE;
+      --accent: #5B3BB5;
+      --accent-dark: #43288F;
+      --tint: #F1EEFB;
+
+      --red: #E5484D;
+      --orange: #F5873B;
+      --yellow: #F2C230;
+      --green: #3FA66B;
+      --blue: #3E7BFA;
+      --violet: #8B5CD6;
+
+      --display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+      --text: "Newsreader", Georgia, "Times New Roman", serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--text);
+      font-size: 1.1875rem;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+    a:hover { color: var(--accent-dark); }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 3px; }
+
+    .skip {
+      position: absolute; left: -999px; top: 0.5rem;
+      background: var(--ink); color: #fff; padding: .5rem .9rem; border-radius: 6px; z-index: 50;
+    }
+    .skip:focus { left: .5rem; color: #fff; }
+
+    /* ---------- Site header ---------- */
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(250, 250, 253, .92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header .bar {
+      max-width: 1120px; margin: 0 auto; padding: .85rem 1.25rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .brand {
+      font-family: var(--display); font-weight: 800; font-size: 1.2rem;
+      color: var(--ink); text-decoration: none; letter-spacing: -.01em;
+      display: inline-flex; align-items: center; gap: .55rem;
+    }
+    .brand-mark {
+      width: 1.6rem; height: .8rem; border-radius: 1.6rem 1.6rem 0 0;
+      background: radial-gradient(circle at 50% 100%, transparent 0 28%, var(--red) 28% 40%, var(--yellow) 40% 52%, var(--green) 52% 64%, var(--blue) 64% 76%, var(--violet) 76% 88%, transparent 88%);
+    }
+    .site-header nav { display: flex; gap: 1.4rem; font-family: var(--display); font-weight: 500; font-size: .98rem; }
+    .site-header nav a { color: var(--ink-soft); text-decoration: none; }
+    .site-header nav a:hover, .site-header nav a[aria-current] { color: var(--ink); }
+    .site-header nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--violet); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+    .hero::after {
+      content: "";
+      position: absolute; right: -9rem; bottom: -14rem;
+      width: 38rem; height: 38rem; border-radius: 50%;
+      background: radial-gradient(circle at 50% 50%,
+        var(--paper) 0 34%,
+        var(--violet) 34% 40%,
+        var(--blue) 40% 46%,
+        var(--green) 46% 52%,
+        var(--yellow) 52% 58%,
+        var(--orange) 58% 64%,
+        var(--red) 64% 70%,
+        transparent 70%);
+      pointer-events: none;
+    }
+    .hero .inner {
+      position: relative; z-index: 1;
+      max-width: 1120px; margin: 0 auto; padding: 4.5rem 1.25rem 4rem;
+    }
+    .crumbs { font-family: var(--display); font-size: .95rem; color: var(--ink-soft); margin: 0 0 1.5rem; }
+    .crumbs a { color: var(--ink-soft); }
+    .crumbs a:hover { color: var(--ink); }
+    .crumbs span[aria-hidden] { margin: 0 .4rem; }
+    h1 {
+      font-family: var(--display); font-weight: 800;
+      font-size: clamp(2.3rem, 5.6vw, 4.1rem); line-height: 1.04; letter-spacing: -.03em;
+      margin: 0 0 1.1rem; max-width: 15ch;
+    }
+    .subtitle {
+      font-size: clamp(1.2rem, 2.4vw, 1.5rem); line-height: 1.45; color: var(--ink-soft);
+      max-width: 34ch; margin: 0 0 2rem;
+    }
+    .meta { font-family: var(--display); font-size: .95rem; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+    .meta strong { color: var(--ink); font-weight: 700; }
+
+    /* ---------- Featured image ---------- */
+    .feature { max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.25rem 0; }
+    .feature figure { margin: 0; }
+    .feature img {
+      width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+      border-radius: 14px; background: var(--tint);
+    }
+    .feature figcaption { font-family: var(--display); font-size: .9rem; color: var(--ink-soft); margin-top: .7rem; }
+
+    /* ---------- Layout ---------- */
+    .layout {
+      max-width: 1120px; margin: 0 auto; padding: 3rem 1.25rem 4rem;
+      display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem;
+    }
+    @media (min-width: 1000px) {
+      .layout { grid-template-columns: 220px minmax(0, 1fr); gap: 4rem; }
+    }
+
+    .toc { font-family: var(--display); font-size: .95rem; }
+    @media (min-width: 1000px) { .toc { position: sticky; top: 6rem; align-self: start; } }
+    .toc h2 { font-size: 1rem; font-weight: 700; margin: 0 0 .8rem; }
+    .toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+    .toc li a {
+      display: block; padding: .35rem 0 .35rem 1rem; margin-left: -2px; border-left: 2px solid transparent;
+      color: var(--ink-soft); text-decoration: none; line-height: 1.35;
+    }
+    .toc li a:hover { color: var(--ink); border-left-color: var(--violet); }
+
+    /* ---------- Article ---------- */
+    article { max-width: 66ch; }
+    article > p:first-of-type { font-size: 1.35rem; line-height: 1.6; }
+    article p { margin: 0 0 1.3rem; }
+    article h2 {
+      font-family: var(--display); font-weight: 700;
+      font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.15; letter-spacing: -.02em;
+      margin: 3.2rem 0 1rem;
+    }
+    article h2::before {
+      content: ""; display: block; width: 3.2rem; height: 5px; border-radius: 3px; margin-bottom: 1rem;
+      background: linear-gradient(90deg, var(--red) 0 16.6%, var(--orange) 0 33.3%, var(--yellow) 0 50%, var(--green) 0 66.6%, var(--blue) 0 83.3%, var(--violet) 0);
+    }
+
+    /* Tips list: colored markers carry the rainbow */
+    .tips { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: .75rem; }
+    .tips li {
+      position: relative; padding: .9rem 1rem .9rem 3rem;
+      background: #fff; border: 1px solid var(--line); border-radius: 10px; line-height: 1.5;
+    }
+    .tips li::before {
+      content: ""; position: absolute; left: 1rem; top: 1.15rem;
+      width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--c);
+    }
+    .tips li:nth-child(1) { --c: var(--red); }
+    .tips li:nth-child(2) { --c: var(--orange); }
+    .tips li:nth-child(3) { --c: var(--yellow); }
+    .tips li:nth-child(4) { --c: var(--green); }
+    .tips li:nth-child(5) { --c: var(--blue); }
+
+    /* Product callout */
+    .product-callout {
+      margin: 2rem 0; padding: 1.5rem 1.6rem;
+      background: var(--tint); border-radius: 14px; border-left: 6px solid var(--violet);
+      font-family: var(--display);
+    }
+    .product-callout p { margin: 0 0 1rem; font-size: 1.02rem; line-height: 1.5; }
+    .product-callout p:first-child { font-weight: 700; font-size: 1.15rem; margin-bottom: .4rem; }
+    .btn {
+      display: inline-block; background: var(--ink); color: #fff; text-decoration: none;
+      font-weight: 700; font-size: 1rem; padding: .75rem 1.3rem; border-radius: 999px;
+    }
+    .btn:hover { background: var(--accent-dark); color: #fff; }
+
+    /* Seasons */
+    .seasons { display: grid; gap: .75rem; margin: 1.5rem 0; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+    .seasons div { background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 10px; padding: .9rem 1rem 1rem; font-size: 1.02rem; line-height: 1.5; }
+    .seasons h3 { font-family: var(--display); font-size: 1.05rem; margin: 0 0 .3rem; }
+    .seasons p { margin: 0; }
+    .seasons div:nth-child(1) { --c: var(--green); }
+    .seasons div:nth-child(2) { --c: var(--yellow); }
+    .seasons div:nth-child(3) { --c: var(--orange); }
+
+    .closing {
+      margin-top: 3.2rem; padding-top: 2rem; border-top: 1px solid var(--line);
+    }
+    .closing h2 { margin-top: 0; }
+    .closing h2::before { display: none; }
+
+    /* ---------- Footer ---------- */
+    .site-footer { border-top: 1px solid var(--line); font-family: var(--display); font-size: .95rem; color: var(--ink-soft); }
+    .site-footer .bar {
+      max-width: 1120px; margin: 0 auto; padding: 1.75rem 1.25rem;
+      display: flex; flex-wrap: wrap; gap: .75rem 2rem; justify-content: space-between;
+    }
+    .site-footer a { color: var(--ink-soft); }
+    .site-footer a:hover { color: var(--ink); }
+
+    @media (max-width: 640px) {
+      body { font-size: 1.125rem; }
+      .site-header nav { gap: 1rem; }
+      .hero .inner { padding: 3rem 1.25rem 3rem; }
+      .hero::after { width: 24rem; height: 24rem; right: -9rem; bottom: -10rem; opacity: .85; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#article">Skip to article</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true"></span>Home &amp; Color</a>
+      <nav aria-label="Main">
+        <a href="#" aria-current="page">Blog</a>
+        <a href="https://thegnomeshop.ca/" target="_blank" rel="noopener">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="inner">
+        <p class="crumbs"><a href="#">Blog</a><span aria-hidden="true">/</span>Home decor</p>
+        <h1>How to Bring More Color and Creativity into Your Home</h1>
+        <p class="subtitle">Simple decorating ideas for a bright, cheerful, and personalized living space</p>
+        <div class="meta">
+          <span><strong>Home decor</strong></span>
+          <span>3 min read</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="feature">
+      <figure>
+        <img src="blog.png" alt="A colorful home shelf decorated with rainbow ornaments and handmade accessories" width="1600" height="900" fetchpriority="high">
+      </figure>
+    </div>
+
+    <div class="layout">
+      <aside class="toc" aria-label="In this article">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#colorful-accessories">Colorful home accessories</a></li>
+          <li><a href="#whimsical-characters">Whimsical characters</a></li>
+          <li><a href="#decorative-shelf">A decorative shelf</a></li>
+          <li><a href="#handmade">Handmade decorations</a></li>
+          <li><a href="#seasonal">Seasonal ideas</a></li>
+          <li><a href="#final-thoughts">Final thoughts</a></li>
+        </ol>
+      </aside>
+
+      <article id="article">
+        <p>A colorful home can create a positive atmosphere and make everyday surroundings feel more inviting. Whether you enjoy bold decorative accents or prefer subtle pops of color, adding creative accessories is an easy way to refresh your interior. From handmade ornaments to playful fabric decorations, small details can make a big difference.</p>
+
+        <h2 id="colorful-accessories">The beauty of colorful home accessories</h2>
+        <p>Colors have an important role in interior decorating. Bright shades can bring energy to neutral spaces, while softer tones create a calm and comfortable environment. Decorative cushions, colorful vases, patterned rugs, and handmade ornaments are excellent ways to introduce different colors without changing your entire interior.</p>
+        <p>You can experiment with different color combinations to find a style that reflects your personality. Rainbow-inspired decorations are particularly appealing because they combine multiple shades into one cheerful design.</p>
+
+        <h2 id="whimsical-characters">Add whimsical characters to your decorative collection</h2>
+        <p>Decorative characters are a fun way to make shelves, tables, and display corners more interesting. From miniature animals to handmade dolls and fantasy-inspired ornaments, these accessories can add charm to almost any room.</p>
+        <p>For people who enjoy playful and colorful decorations, <a href="https://thegnomeshop.ca/product/rainbow-female-gnomes-faceless-doll/" target="_blank" rel="noopener">Rainbow Female Gnomes Faceless Doll</a> designs offer an interesting decorative option. Their colorful appearance, distinctive faceless style, and charming outfits make them suitable for decorative shelves, bedroom tables, craft displays, and themed collections.</p>
+
+        <aside class="product-callout" aria-label="Featured product">
+          <p>Rainbow Female Gnomes Faceless Doll</p>
+          <p>A colorful, faceless gnome doll that works on shelves, bedroom tables, and craft displays.</p>
+          <a class="btn" href="https://thegnomeshop.ca/product/rainbow-female-gnomes-faceless-doll/" target="_blank" rel="noopener">View the doll</a>
+        </aside>
+
+        <p>These whimsical figures can also be paired with artificial flowers, miniature houses, and other colorful accessories to create an attractive display.</p>
+
+        <h2 id="decorative-shelf">Create a beautiful decorative shelf</h2>
+        <p>A decorative shelf provides the perfect opportunity to showcase your favorite accessories. Instead of filling every space with similar objects, try combining different shapes, sizes, and textures. Here are a few simple ideas:</p>
+        <ul class="tips">
+          <li>Place colorful decorative dolls beside small flower pots.</li>
+          <li>Add miniature houses for a playful display.</li>
+          <li>Use pastel-colored containers to create visual balance.</li>
+          <li>Include framed artwork or small decorative signs.</li>
+          <li>Arrange ornaments at different heights for a more interesting appearance.</li>
+        </ul>
+        <p>A balanced arrangement helps each decorative piece stand out.</p>
+
+        <h2 id="handmade">Use handmade decorations for a personal touch</h2>
+        <p>Handmade accessories can make a home feel more personal and creative. Fabric ornaments, knitted figures, embroidered decorations, and handcrafted dolls often feature distinctive details that make them special.</p>
+        <p>They are also wonderful conversation pieces and can be incorporated into different decorating themes throughout the year.</p>
+
+        <h2 id="seasonal">Explore seasonal decorating ideas</h2>
+        <p>Colorful decorations are not limited to one season.</p>
+        <div class="seasons">
+          <div>
+            <h3>Spring</h3>
+            <p>Combine bright ornaments with flowers and greenery.</p>
+          </div>
+          <div>
+            <h3>Summer</h3>
+            <p>Ideal for vibrant displays.</p>
+          </div>
+          <div>
+            <h3>Autumn</h3>
+            <p>Introduce warm shades such as orange, red, and golden yellow.</p>
+          </div>
+        </div>
+        <p>You can rearrange your favorite decorative figures with seasonal accessories to create fresh displays without purchasing entirely new collections.</p>
+
+        <section class="closing" aria-labelledby="final-thoughts">
+          <h2 id="final-thoughts">Final thoughts</h2>
+          <p>Creating a colorful and welcoming home is all about choosing decorations that bring joy and reflect your personal style. From handmade ornaments to whimsical character figures, small accessories can transform ordinary spaces into something memorable.</p>
+          <p>Experiment with different colors, textures, and decorative arrangements to create an interior that feels cheerful, creative, and uniquely yours.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="bar">
+      <span>&copy; <span id="year">2026</span> Home &amp; Color. All rights reserved.</span>
+      <a href="https://thegnomeshop.ca/product/rainbow-female-gnomes-faceless-doll/" target="_blank" rel="noopener">Rainbow Female Gnomes Faceless Doll</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
